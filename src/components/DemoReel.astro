@@ -1,6 +1,6 @@
 ---
-import Header from "./Header.astro";
 import { demoReelItem } from "../data/portfolio";
+import Header from "./Header.astro";
 
 const isDriveEmbed = demoReelItem.embedSrc?.includes("drive.google.com");
 const mediaAspect = isDriveEmbed ? "aspect-video md:aspect-[4/3]" : "aspect-video";

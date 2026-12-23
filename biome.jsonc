@@ -1,4 +1,7 @@
 {
+  "files": {
+    "includes": ["**", "!.astro", "!dist"]
+  },
   "formatter": {
     "indentStyle": "space",
     "indentWidth": 2,
