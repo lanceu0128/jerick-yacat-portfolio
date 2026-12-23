@@ -11,6 +11,17 @@ export interface PortfolioItem {
 
 const placeholderImage = "/temp-thumbnail.webp";
 
+export const demoReelItem: PortfolioItem = {
+  title: "Demo Reel (2026)",
+  description: "Footage that I have recorded, edited, and color graded from the past two years.",
+  imageSrc: "https://img.youtube.com/vi/hHPdft_tzBA/hqdefault.jpg",
+  imageAlt: "Thumbnail for Demo Reel",
+  href: "https://www.youtube.com/watch?v=hHPdft_tzBA",
+  embedSrc: "https://www.youtube.com/embed/hHPdft_tzBA",
+  embedTitle: "Demo Reel",
+  note: "Song: Hikari by Nujabes, ft. Substantial",
+}
+
 export const videoItems: PortfolioItem[] = [
   {
     title: "My Dollar (2025)",
@@ -33,14 +44,23 @@ export const videoItems: PortfolioItem[] = [
     embedTitle: "Zooming into the Nostalgic Lens - How the Body Processes Memories",
     note: "Submitted for PNB 3120W (Public Communication of Physiology and Neurobiology) at UConn.",
   },
+  // {
+  //   title: "I Otama-Love You! (2021)",
+  //   description: "A sentient otamatone instrument races to confess to his true love before it's too late.",
+  //   imageSrc: placeholderImage,
+  //   imageAlt: "Thumbnail for I Otama-Love You!",
+  //   href: "https://drive.google.com/open?id=15KIFXZW8oyQPZf11SlUEqmBilv-dpH8G",
+  //   embedSrc: "https://drive.google.com/file/d/15KIFXZW8oyQPZf11SlUEqmBilv-dpH8G/preview",
+  //   embedTitle: "I Otama Love You | Shortened Edition.mp4",
+  // },
   {
-    title: "I Otama-Love You! (2021)",
-    description: "A sentient otamatone instrument races to confess to his true love before it's too late.",
-    imageSrc: placeholderImage,
-    imageAlt: "Thumbnail for I Otama-Love You!",
-    href: "https://drive.google.com/open?id=15KIFXZW8oyQPZf11SlUEqmBilv-dpH8G",
-    embedSrc: "https://drive.google.com/file/d/15KIFXZW8oyQPZf11SlUEqmBilv-dpH8G/preview",
-    embedTitle: "I Otama Love You | Shortened Edition.mp4",
+    title: "Monty Can't Sleep (2026)",
+    description: "A scientific communication video discussing the causes and effects of insomnia, starring a monkey who cannot fall asleep on a very important night.",
+    imageSrc: "https://img.youtube.com/vi/Y3HnGwFBPPc/hqdefault.jpg",
+    imageAlt: "Thumbnail for Monty Can't Sleep",
+    href: "https://www.youtube.com/watch?v=Y3HnGwFBPPc",
+    embedSrc: "https://www.youtube.com/embed/Y3HnGwFBPPc",
+    embedTitle: "Monty Can't Sleep",
   },
   {
     title: "Ocean Park 2025",

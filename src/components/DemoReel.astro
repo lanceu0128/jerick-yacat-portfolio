@@ -1,0 +1,66 @@
+---
+import Header from "./Header.astro";
+import { demoReelItem } from "../data/portfolio";
+
+const isDriveEmbed = demoReelItem.embedSrc?.includes("drive.google.com");
+const mediaAspect = isDriveEmbed ? "aspect-video md:aspect-[4/3]" : "aspect-video";
+const showMobileThumbnail = !demoReelItem.embedSrc || isDriveEmbed;
+---
+
+<section id="demo-reel" class="bg-sky-500 px-5 pt-10" aria-label="Demo Reel">
+  <div class="mx-auto max-w-5xl lg:max-w-5xl">
+    <Header title={demoReelItem.title} align="center" />
+
+    <div class="block border-4 border-yellow-100 bg-black">
+    <span class:list={["relative block overflow-hidden", mediaAspect]}>
+      {
+        demoReelItem.embedSrc && (
+          <iframe
+            class:list={["size-full", isDriveEmbed ? "hidden md:block" : "block"]}
+            src={demoReelItem.embedSrc}
+            title={demoReelItem.embedTitle ?? demoReelItem.title}
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture"
+            allowfullscreen
+          />
+        )
+      }
+      {
+        showMobileThumbnail && (
+          <a
+            class:list={[
+              "block size-full transition-opacity",
+              demoReelItem.embedSrc ? "md:hidden" : "",
+              demoReelItem.href ? "hover:opacity-85" : "pointer-events-none",
+            ]}
+            href={demoReelItem.href ?? undefined}
+            target={demoReelItem.href ? "_blank" : undefined}
+            rel={demoReelItem.href ? "noreferrer" : undefined}
+            aria-label={demoReelItem.href ? demoReelItem.title : undefined}
+          >
+            <img
+              class="size-full object-cover"
+              src={demoReelItem.imageSrc}
+              alt={demoReelItem.imageAlt}
+              onerror="this.onerror=null;this.src='/temp-thumbnail.webp';"
+            />
+          </a>
+        )
+      }
+      </span>
+    </div>
+
+    <div class="flex flex-col gap-1 mt-5 font-mono text-white">
+      <p class="text-md font-bold leading-tight md:text-lg">
+        {demoReelItem.description}
+      </p>
+      {
+        demoReelItem.note && (
+          <p class="mt-2 text-sm font-bold italic leading-tight md:text-base">
+            {demoReelItem.note}
+          </p>
+        )
+      }
+    </div>
+  </div>
+</section>

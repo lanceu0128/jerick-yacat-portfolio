@@ -1,11 +1,11 @@
 ---
 interface Props {
   title: string;
-  align?: "left" | "right";
+  align?: "left" | "right" | "center";
 }
 
 const { title, align = "left" } = Astro.props;
-const alignment = align === "right" ? "items-end text-right" : "items-start text-left";
+const alignment = align === "right" ? "items-end text-right" : align === "center" ? "items-center text-center": "items-start text-left";
 ---
 
 <div class:list={["py-6 flex flex-col w-full", alignment]}>
