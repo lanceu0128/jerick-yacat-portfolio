@@ -68,7 +68,7 @@ export const videoItems: PortfolioItem[] = [
     title: "Ocean Park 2025",
     description:
       "A montage video showcasing the sealife footage my family and I filmed at Ocean Park aquarium in the Philippines.",
-    imageSrc: placeholderImage,
+    imageSrc: "./ocean-park.webp",
     imageAlt: "Thumbnail for Ocean Park 2025",
     href: "https://drive.google.com/open?id=1_1Yr_ymoEZxfv8cjNKxrAnKJ-sw6GScQ",
     embedSrc: "https://drive.google.com/file/d/1_1Yr_ymoEZxfv8cjNKxrAnKJ-sw6GScQ/preview",
