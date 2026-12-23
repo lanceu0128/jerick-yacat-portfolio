@@ -6,7 +6,13 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "preview": "astro preview"
+    "preview": "astro preview",
+    "check": "biome check",
+    "check:write": "biome check --write",
+    "lint": "biome lint --write",
+    "lint:check": "biome lint",
+    "fmt": "biome format --write",
+    "fmt:check": "biome format"
   },
   "keywords": [],
   "author": "",
@@ -25,6 +31,7 @@
     "tailwindcss": "^4.3.0"
   },
   "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
     "wrangler": "^4.100.0"
   }
 }

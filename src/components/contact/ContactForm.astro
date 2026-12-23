@@ -17,7 +17,7 @@ import { contactEmail } from "../../data/contact";
         name="name"
         placeholder="[Name]"
         required
-      />
+      >
     </label>
 
     <label class="grid text-base font-bold md:text-lg">
@@ -28,7 +28,7 @@ import { contactEmail } from "../../data/contact";
         name="email"
         placeholder="[Email]"
         required
-      />
+      >
     </label>
 
     <label class="grid text-base font-bold md:text-lg">
@@ -53,23 +53,23 @@ import { contactEmail } from "../../data/contact";
 </form>
 
 <script>
-  const contactForm = document.getElementById("contact-form");
+const contactForm = document.getElementById("contact-form");
 
-  if (contactForm instanceof HTMLFormElement) {
-    contactForm.addEventListener("submit", (event) => {
-      event.preventDefault();
-      
-      const formData = new FormData(contactForm);
-      const contactEmail = contactForm.dataset.contactEmail;
-      const name = String(formData.get("name") || "").trim();
-      const email = String(formData.get("email") || "").trim();
-      const message = String(formData.get("message") || "").trim();
-      const subject = "Portfolio Contact";
-      const body = [`Name: ${name}`, `Email: ${email}`, "", "Message:", message].join("\n");
+if (contactForm instanceof HTMLFormElement) {
+  contactForm.addEventListener("submit", (event) => {
+    event.preventDefault();
 
-      const mailtoUrl = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    const formData = new FormData(contactForm);
+    const contactEmail = contactForm.dataset.contactEmail;
+    const name = String(formData.get("name") || "").trim();
+    const email = String(formData.get("email") || "").trim();
+    const message = String(formData.get("message") || "").trim();
+    const subject = "Portfolio Contact";
+    const body = [`Name: ${name}`, `Email: ${email}`, "", "Message:", message].join("\n");
 
-      window.location.href = mailtoUrl;
-    });
-  }
+    const mailtoUrl = `mailto:${contactEmail}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+    window.location.href = mailtoUrl;
+  });
+}
 </script>

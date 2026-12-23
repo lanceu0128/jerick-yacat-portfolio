@@ -9,15 +9,13 @@ import { videoItems } from "../data/portfolio";
     <Header title="Video" />
 
     <div class="grid gap-14">
-      {
-        videoItems.map((item, index) => (
-          <VideoCard
-            item={item}
-            align={index % 2 === 0 ? "left" : "right"}
-            imageSide={index % 2 === 0 ? "left" : "right"}
-          />
-        ))
-      }
+      {videoItems.map((item, index) => (
+        <VideoCard
+          item={item}
+          align={index % 2 === 0 ? "left" : "right"}
+          imageSide={index % 2 === 0 ? "left" : "right"}
+        />
+      ))}
     </div>
   </div>
 </section>

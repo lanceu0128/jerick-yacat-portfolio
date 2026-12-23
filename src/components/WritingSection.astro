@@ -9,11 +9,9 @@ import { writingItems } from "../data/portfolio";
     <Header title="Writing" align="right" />
 
     <div class="grid grid-cols-1 gap-x-5 gap-y-9 md:grid-cols-2 md:gap-x-10 md:gap-y-12">
-      {
-        writingItems.map((item, index) => (
-          <WritingCard item={item} align={index % 2 === 0 ? "left" : "right"} />
-        ))
-      }
+      {writingItems.map((item, index) => (
+        <WritingCard item={item} align={index % 2 === 0 ? "left" : "right"} />
+      ))}
     </div>
   </div>
 </section>

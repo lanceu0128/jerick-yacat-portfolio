@@ -16,7 +16,7 @@ const navItems = ["Video", "Writing", "Contact"];
         src="/jerick.webp"
         alt="Jerick Yacat"
         aria-label="Jerick Yacat Home"
-      />
+      >
     </a>
 
     <div>
@@ -29,16 +29,14 @@ const navItems = ["Video", "Writing", "Contact"];
       </button>
 
       <div class="hidden items-center gap-7 md:flex">
-        {
-          navItems.map((item) => (
-            <a
-              class="text-lg leading-none text-white no-underline font-sans font-bold"
-              href={`#${item.toLowerCase()}`}
-            >
-              {item}
-            </a>
-          ))
-        }
+        {navItems.map((item) => (
+          <a
+            class="text-lg leading-none text-white no-underline font-sans font-bold"
+            href={`#${item.toLowerCase()}`}
+          >
+            {item}
+          </a>
+        ))}
       </div>
     </div>
   </nav>

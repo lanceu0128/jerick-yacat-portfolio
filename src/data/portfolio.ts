@@ -20,12 +20,13 @@ export const demoReelItem: PortfolioItem = {
   embedSrc: "https://www.youtube.com/embed/hHPdft_tzBA",
   embedTitle: "Demo Reel",
   note: "Song: Hikari by Nujabes, ft. Substantial",
-}
+};
 
 export const videoItems: PortfolioItem[] = [
   {
     title: "My Dollar (2025)",
-    description: "A hungry student cannot find his dollar after trying to buy a snack at the vending machine.",
+    description:
+      "A hungry student cannot find his dollar after trying to buy a snack at the vending machine.",
     imageSrc: "https://img.youtube.com/vi/5-NMg_Ddx4I/hqdefault.jpg",
     imageAlt: "Thumbnail for My Dollar",
     href: "https://www.youtube.com/watch?v=5-NMg_Ddx4I",
@@ -55,7 +56,8 @@ export const videoItems: PortfolioItem[] = [
   // },
   {
     title: "Monty Can't Sleep (2026)",
-    description: "A scientific communication video discussing the causes and effects of insomnia, starring a monkey who cannot fall asleep on a very important night.",
+    description:
+      "A scientific communication video discussing the causes and effects of insomnia, starring a monkey who cannot fall asleep on a very important night.",
     imageSrc: "https://img.youtube.com/vi/Y3HnGwFBPPc/hqdefault.jpg",
     imageAlt: "Thumbnail for Monty Can't Sleep",
     href: "https://www.youtube.com/watch?v=Y3HnGwFBPPc",
@@ -78,7 +80,8 @@ export const videoItems: PortfolioItem[] = [
 export const writingItems: PortfolioItem[] = [
   {
     title: "Marlo and the Purple Eyes (2022)",
-    description: "A soldier is sent on a quest to find an ancient relic, right after the end of a gruesome war.",
+    description:
+      "A soldier is sent on a quest to find an ancient relic, right after the end of a gruesome war.",
     imageSrc: placeholderImage,
     imageAlt: "Thumbnail for Marlo and the Purple Eyes",
     href: "https://drive.google.com/open?id=11Ks1ESzbNw9Cz3XpiZMGGYQR3Kq-IPhM",
@@ -87,7 +90,8 @@ export const writingItems: PortfolioItem[] = [
   },
   {
     title: "My Dollar (2025)",
-    description: "A hungry student cannot find his dollar after trying to buy a snack at the vending machine.",
+    description:
+      "A hungry student cannot find his dollar after trying to buy a snack at the vending machine.",
     imageSrc: placeholderImage,
     imageAlt: "Thumbnail for My Dollar screenplay",
     href: "https://drive.google.com/open?id=1quC8ZRhDcHbxZlB6Y1PxachQYn9uvlUl",
@@ -99,7 +103,8 @@ export const writingItems: PortfolioItem[] = [
     description:
       "A physiological laboratory report examining participant reactions to watching videos of different genres.",
     imageSrc: placeholderImage,
-    imageAlt: "Thumbnail for The Autonomic Nervous System's Response to Horror and Relaxing Content",
+    imageAlt:
+      "Thumbnail for The Autonomic Nervous System's Response to Horror and Relaxing Content",
     href: "https://drive.google.com/open?id=11Q-qQvnr0GC9go_aJpzJg62unda7Q5kL",
     embedSrc: "https://drive.google.com/file/d/11Q-qQvnr0GC9go_aJpzJg62unda7Q5kL/preview",
     embedTitle: "Copy of FINAL DRAFT Jerick Yacat Lab Report PNB 2776.pdf",
@@ -115,7 +120,8 @@ export const writingItems: PortfolioItem[] = [
   // },
   {
     title: "Don't Dive Into Irukandji Syndrome (2025)",
-    description: "An infographic listing the potential dangers and treatment options for irukandji jellyfish stings.",
+    description:
+      "An infographic listing the potential dangers and treatment options for irukandji jellyfish stings.",
     imageSrc: placeholderImage,
     imageAlt: "Thumbnail for Don't Dive Into Irukandji Syndrome",
     href: "https://drive.google.com/open?id=1q6vYf-aCq1rxIoM3sykgU__yCGU95wEJ",

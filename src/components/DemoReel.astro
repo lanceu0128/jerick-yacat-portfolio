@@ -12,9 +12,8 @@ const showMobileThumbnail = !demoReelItem.embedSrc || isDriveEmbed;
     <Header title={demoReelItem.title} align="center" />
 
     <div class="block border-4 border-yellow-100 bg-black">
-    <span class:list={["relative block overflow-hidden", mediaAspect]}>
-      {
-        demoReelItem.embedSrc && (
+      <span class:list={["relative block overflow-hidden", mediaAspect]}>
+        {demoReelItem.embedSrc && (
           <iframe
             class:list={["size-full", isDriveEmbed ? "hidden md:block" : "block"]}
             src={demoReelItem.embedSrc}
@@ -23,10 +22,8 @@ const showMobileThumbnail = !demoReelItem.embedSrc || isDriveEmbed;
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; fullscreen; gyroscope; picture-in-picture"
             allowfullscreen
           />
-        )
-      }
-      {
-        showMobileThumbnail && (
+        )}
+        {showMobileThumbnail && (
           <a
             class:list={[
               "block size-full transition-opacity",
@@ -45,8 +42,7 @@ const showMobileThumbnail = !demoReelItem.embedSrc || isDriveEmbed;
               onerror="this.onerror=null;this.src='/temp-thumbnail.webp';"
             />
           </a>
-        )
-      }
+        )}
       </span>
     </div>
 
@@ -54,13 +50,9 @@ const showMobileThumbnail = !demoReelItem.embedSrc || isDriveEmbed;
       <p class="text-md font-bold leading-tight md:text-lg">
         {demoReelItem.description}
       </p>
-      {
-        demoReelItem.note && (
-          <p class="mt-2 text-sm font-bold italic leading-tight md:text-base">
-            {demoReelItem.note}
-          </p>
-        )
-      }
+      {demoReelItem.note && (
+        <p class="mt-2 text-sm font-bold italic leading-tight md:text-base">{demoReelItem.note}</p>
+      )}
     </div>
   </div>
 </section>
