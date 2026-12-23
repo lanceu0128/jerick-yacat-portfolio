@@ -6,6 +6,7 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro check && astro build",
+    "checks": "astro check && biome check",
     "preview": "astro preview",
     "typecheck": "astro check",
     "biome:fix": "biome check --write",
