@@ -1,5 +1,6 @@
 ---
 import type { PortfolioItem } from "../data/portfolio";
+import YouTubeEmbed from "./YouTubeEmbed.astro";
 
 interface Props {
   item: PortfolioItem;
@@ -12,6 +13,7 @@ const textAlign = align === "right" ? "text-right items-end" : "text-left items-
 const imageOrder = imageSide === "right" ? "md:order-2" : "md:order-1";
 const textOrder = imageSide === "right" ? "md:order-1" : "md:order-2";
 const isDriveEmbed = item.embedSrc?.includes("drive.google.com");
+const isYouTubeEmbed = item.embedSrc?.includes("youtube.com/embed/");
 const mediaAspect = isDriveEmbed ? "aspect-video md:aspect-[4/3]" : "aspect-video";
 const showMobileThumbnail = !item.embedSrc || isDriveEmbed;
 ---
@@ -19,7 +21,14 @@ const showMobileThumbnail = !item.embedSrc || isDriveEmbed;
 <article class="grid gap-3 md:grid-cols-2 md:items-start md:gap-5">
   <div class:list={["block border-4 border-yellow-100 bg-black", imageOrder]}>
     <span class:list={["relative block overflow-hidden", mediaAspect]}>
-      {item.embedSrc && (
+      {isYouTubeEmbed && item.embedSrc && (
+        <YouTubeEmbed
+          embedSrc={item.embedSrc}
+          title={item.embedTitle ?? item.title}
+          href={item.href}
+        />
+      )}
+      {!isYouTubeEmbed && item.embedSrc && (
         <iframe
           class:list={["size-full", isDriveEmbed ? "hidden md:block" : "block"]}
           src={item.embedSrc}

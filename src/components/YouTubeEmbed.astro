@@ -1,0 +1,28 @@
+---
+import "lite-youtube-embed/src/lite-yt-embed.css";
+
+interface Props {
+  embedSrc: string;
+  title: string;
+  href: string;
+}
+
+const { embedSrc, title, href } = Astro.props;
+const videoId = new URL(embedSrc).pathname.split("/")[2];
+---
+
+<lite-youtube
+  videoid={videoId}
+  title={title}
+  playlabel={`Play ${title}`}
+  class="size-full"
+  style="max-width: none;"
+>
+  <a href={href} class="lyt-playbtn" title={`Play ${title}`}>
+    <span class="lyt-visually-hidden">Play {title}</span>
+  </a>
+</lite-youtube>
+
+<script>
+import "lite-youtube-embed/src/lite-yt-embed.js";
+</script>

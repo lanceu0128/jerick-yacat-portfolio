@@ -1,8 +1,10 @@
 ---
 import { demoReelItem } from "../data/portfolio";
 import Header from "./Header.astro";
+import YouTubeEmbed from "./YouTubeEmbed.astro";
 
 const isDriveEmbed = demoReelItem.embedSrc?.includes("drive.google.com");
+const isYouTubeEmbed = demoReelItem.embedSrc?.includes("youtube.com/embed/");
 const mediaAspect = isDriveEmbed ? "aspect-video md:aspect-[4/3]" : "aspect-video";
 const showMobileThumbnail = !demoReelItem.embedSrc || isDriveEmbed;
 ---
@@ -13,7 +15,14 @@ const showMobileThumbnail = !demoReelItem.embedSrc || isDriveEmbed;
 
     <div class="block border-4 border-yellow-100 bg-black">
       <span class:list={["relative block overflow-hidden", mediaAspect]}>
-        {demoReelItem.embedSrc && (
+        {isYouTubeEmbed && demoReelItem.embedSrc && (
+          <YouTubeEmbed
+            embedSrc={demoReelItem.embedSrc}
+            title={demoReelItem.embedTitle ?? demoReelItem.title}
+            href={demoReelItem.href}
+          />
+        )}
+        {!isYouTubeEmbed && demoReelItem.embedSrc && (
           <iframe
             class:list={["size-full", isDriveEmbed ? "hidden md:block" : "block"]}
             src={demoReelItem.embedSrc}
